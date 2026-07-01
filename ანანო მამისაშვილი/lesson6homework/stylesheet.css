@@ -1,0 +1,117 @@
+body {
+    background-color: #fcfdfa;
+}
+header p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 50px;
+    margin: 0;
+    color: #8fa43b;
+    margin-right: 50px;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+#logo {
+    width: 50px;
+}
+#nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    margin-left: 70px;
+    margin-right: 60px;
+}
+#nav-links a {
+    font-size: 24px;
+    text-decoration: none;
+    color: #617028;
+}
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 60px;
+}
+.gallery-container img {
+    width: 290px;
+    height: 200px;
+    border-radius: 12px;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 30px;
+}
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+th {
+    background-color: #6eb897;
+    color: #fcfdfa;
+}
+td {
+    padding: 15px 20px;
+    text-align: center;
+    color: #939292;
+    background-color: azure;
+}
+tr:hover th,
+tr:hover td {
+    background-color: #c6d0c9;
+    color: rgb(236, 236, 151);
+    cursor: grab;
+}
+th,
+td {
+    text-align: center;
+    border: 2px solid black;
+    padding: 12px;
+}
+form {
+    margin-top: 30px;
+    font-size: 18px;
+    padding: 15px;
+}
+input {
+    border: 1px solid black;
+    padding: 5px;
+    background-color: #c1c5c4;
+}
+input:hover {
+    border-color: #8d9769;
+    cursor: grab;
+    background-color: #749f74;
+}
+input:focus {
+    background-color: #d2d8c5;
+}
+button {
+    padding: 8px 10px;
+    background-color: #9f9f9f;
+    color: #473f3f;
+    border: none;
+    border-radius: 15px;
+}
+button:hover {
+    cursor: grab;
+    background-color: #749f74;
+}
+button:active {
+    background-color: #d2d8c5;
+}
