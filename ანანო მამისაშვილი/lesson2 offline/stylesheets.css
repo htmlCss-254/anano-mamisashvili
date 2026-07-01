@@ -1,0 +1,40 @@
+h1 {
+    color: #1717f9;
+    font-size: 30px;
+    text-align: center;
+}
+
+p {
+    color: rgb(195, 195, 19);
+    text-align: center;
+}
+
+#gist {
+
+    font-weight: bold;
+    font-size: 26px;
+    color: red;
+}
+
+#myimage1 {
+    border: 3px solid black;
+    border-radius: 15%;
+}
+
+#myimage2 {
+    border: 3px solid black;
+    border-radius: 15%;
+}
+
+#myimage3 {
+    border: 10px solid red;
+    border-radius: 15%;
+    
+}
+
+#learnmore {
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+
+}
