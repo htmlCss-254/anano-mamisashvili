@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+nav a {
+    font-family: "roboto", Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 24px;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 5px;
+    margin-top: 40px;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 94px;
+}
+body {
+   
+    width: 960px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+}
+    
+
+#title {
+    text-align: center;
+    font-size: 64px;
+    font-family: "roboto", Arial, Helvetica, sans-serif;
+    color: black;
+    margin: 0;
+    border: none;
+}
+    main {
+        display: flex;
+        margin: 0;
+        margin-top: 66px;
+        flex-direction: column;
+        width: 100%;
+    }
+    .list, .list2, .list3 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+   .list ul, .list2 ul, .list3 ul {
+    font-size:17px ;
+    margin: 0;
+   }
+   .maindiv {
+    display: flex;
+    gap: 90px;
+    margin-top: 55px;
+    }
+    p  {
+        color: black;
+        border: 2px solid black ;
+        border-radius: 15px;
+        padding: 15px;
+        text-align: center;
+        font-size: 24px;
+        
+    }
+.email, .phone {
+    border: 4px solid black;
+    margin: 0;
+    padding: 5px;
+    display: flex;
+}
+.email input, .phone input {
+    width: 100%;
+}
+    
+.contact  {
+    width: 930px;
+    margin-left: 0 !important;
+    height: 40px;
+}
+
+
+    
+   
+   
+
+    
+
+    
+
+
+  
