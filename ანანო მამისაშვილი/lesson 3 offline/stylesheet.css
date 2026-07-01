@@ -1,0 +1,73 @@
+#theone {
+    text-align: center;
+    background-color: #78d2d2;
+    font-size: 15px;
+    color: blueviolet;
+}
+
+.important {
+    color:rgb(213, 175, 119);
+    font-size: 18px;
+}
+
+h1 {
+    color:hsl(240, 43%, 50%);
+    font-size: 30px;
+    text-align: center;
+}
+
+h2 {
+    color:rgb(15, 15, 150);
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+    color:rgb(208, 45, 72);
+}
+
+
+
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid black;
+    background-color: aquamarine;
+}
+th {
+    border: 1px solid black;
+    padding: 10px;
+    color:antiquewhite;
+    
+}
+ #big {
+    width: 800px;
+    heigth: 600px;
+    border: 3px solid black;
+    border-radius: 15%;
+ }
+
+ img {
+    margin-bottom: 20px;
+ }
+
+ img {
+    border-radius: 15%;
+    border: solid black ;
+
+ }
+a {
+    text-decoration: none;
+
+}
+
+a, label, input {
+    display: block;
+    margin-bottom: 10px;
+}
+table {
+    margin-bottom: 20px;
+}
