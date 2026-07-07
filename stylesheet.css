@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+h1 {
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    color: rgb(125, 0, 106);
+    text-shadow: 2px 2px 5px rgb(168, 34, 143);
+    margin-top: 40px;
+    }
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 80px;
+}
+.gallery img {
+    width: 200px;
+    height: 150px;
+    transition: transform all 1s ease;
+}
+.gallery img:hover {
+    transform: skewX(20deg) scaleX(1.8);
+    border-radius: 15%;
+    transition: all 1s ease;
+    cursor: pointer;
+}
+.ticker-container {
+    margin-top: 50px;
+    width: 100%;
+    overflow: hidden;
+    padding: 10px;
+    white-space: nowrap;
+    background-color: #f1afdd;
+} 
+.ticker-text {
+    display: inline-block;
+    color: rgb(127, 61, 207);
+    animation: ticker 10s linear infinite;
+    letter-spacing: 1px;
+    font-size: 18px;
+} 
+@keyframes ticker {
+    from {
+        transform: translateX(100%);
+    }
+      to {  transform: translateX(-100%);
+    }
+}
+body {
+    margin: 0;
+}
+.maincontainer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    color: rgb(212, 94, 187);
+    padding: 10px;
+}
+.table-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+.table-container table {
+    border-collapse: collapse;
+    width: 45%;
+}
+.table-container th, td {
+   border: 1px solid black;
+   color: #520d3d;
+}
+.table-container td {
+    padding: 10px;
+    background-color: rgb(252, 170, 255);
+}
+.table-container th {
+    background-color: rgb(222, 181, 231);
+}
+.assantial-fotter-container {
+    box-sizing: border-box;
+    height: auto;
+    width: 100%;
+    display: flex;
+    margin-top: 40px;
+    flex-direction: column;
+}
+.footer-container  {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(251, 195, 245);
+    padding: 5px;
+    align-items: center;
+}
+.footer-container-logo  {
+     gap: 15px;
+     display: flex;
+     align-items: center;
+ }
+ .footer-container-logo img {
+     width: 30px;
+     height: 30px;
+ }
+ .information-blog {
+    display: flex;
+    justify-content: space-between; 
+    padding: 20px;
+    background-color: #d18ccc; 
+    flex-wrap: wrap; 
+}
+.company-information, 
+.service-information, 
+.account-information, 
+.input-container {
+    display: flex;
+    flex-direction: column; 
+    gap: 8px; 
+}
+.input-container button, input {
+    padding: 8px;
+}
+footer a {
+    text-decoration: none;
+    color: inherit;
+}
+.privace-police-container {
+    background-color: #a0649c;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+}
+
+
+
+
+
+
+    
+ 
+    
+  
+    
+    
