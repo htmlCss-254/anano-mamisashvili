@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-image: url(images/Programming-Language-PNG-Download-Image.png); 
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 200px; 
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+}
+nav {
+    background-color: rgb(234, 232, 127);
+    padding: 10px;
+    display: flex;
+    gap:20px;
+    transform: translateY(-75px);
+   
+}
+nav:hover {
+    cursor: pointer;
+    background-color: green;
+}
+nav a {
+    text-decoration: none;
+    color:  rgb(1, 62, 13);
+    font-size: 18px;
+    text-transform: uppercase;
+}
+h1 {
+    color: rgb(1, 62, 13);
+     transform: translateY(-80px);
+}
+h2 {
+    margin-top: 40px;
+}
+h2, h3, p {
+    color: #59a777;
+    margin-left: 30px;
+    text-align: center;
+}
+.ticker-container {
+    margin-top: 50px;
+    width: 100%;
+    overflow: hidden;
+    padding: 10px;
+    white-space: nowrap;
+    background-color: #1b974a;
+    margin-left: 80px;
+    display: block;
+} 
+.ticker-text {
+    display: inline-block;
+    color: rgb(61, 207, 161);
+    animation: ticker 10s linear infinite;
+    letter-spacing: 1px;
+    font-size: 30px;
+    overflow: hidden;
+} 
+@keyframes ticker {
+    from {
+        transform: translateX(100%);
+    }
+      to {  transform: translateX(-100%);
+ }
+}
+aside a {
+    color:#59a777;
+    text-underline-offset: 2px;
+}
+.main-layout {
+    display: flex;
+    gap: 30px;
+}
+aside {
+    min-width: 250px;
+    padding: 10px;
+    transform: translateY(200px);
+}
+footer {
+    margin-top: 50px;
+    text-align: start;
+    display: flex;
+    align-items: start;
+}
