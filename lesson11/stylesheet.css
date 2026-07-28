@@ -1,0 +1,174 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.5.15,
+* Autoprefixer: v10.5.0
+* Browsers: last 4 version
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --text-color: #333;
+    --accent: #5d6d7e;
+    background-color: #fcfcfc;
+}
+* {
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+}
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+}
+nav ul {
+    list-style: none;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap: 30px;
+    padding: 20px 0;
+    background-color: white;
+    -webkit-box-shadow: 0 2px 5px rgba (0, 0, 0.1);
+            box-shadow: 0 2px 5px rgba (0, 0, 0.1);
+}
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 700;
+}
+.slider {
+    width: 900px;
+    overflow: hidden;
+    height: 400px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    margin: 0 auto;
+    overflow: hidden;
+    gap: 40px;
+    background-color: transparent;
+}
+.slider img {
+    width: 300px;
+    height: 400px;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center;
+       object-position: center;
+    -webkit-animation: scroll 8s linear infinite;
+            animation: scroll 8s linear infinite;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+}
+.slider:hover,
+ .slider:hover * {
+    -webkit-animation-play-state: paused;
+            animation-play-state: paused;
+}
+@-webkit-keyframes scroll {
+   0% { -webkit-transform: translateX(0); transform: translateX(0);}
+   100% {-webkit-transform: translateX(-2400px);transform: translateX(-2400px)};
+}
+@keyframes scroll {
+   0% { -webkit-transform: translateX(0); transform: translateX(0);}
+   100% {-webkit-transform: translateX(-2400px);transform: translateX(-2400px)};
+}
+.grid-container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: 1fr 25px 1fr 25px 1fr;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px; 
+    padding: 30px;
+    max-width: 1200px; 
+    margin: 0 auto; 
+    margin-top: 100px;
+}
+.card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 20px;
+    border-radius: 12px;
+    -webkit-box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    -webkit-transition: -webkit-transform 0.3s ease; 
+    transition: -webkit-transform 0.3s ease; 
+    transition: transform 0.3s ease; 
+    transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card h2 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+.card p {
+    color: var(--text-color);
+    line-height: 1.6;
+    font-size: 1rem;
+}
+.card {
+    color: var(--text-color);
+    border-left: 5px solid var(--accent);
+    background-color: var(--background-color);
+    padding: 20px;
+    border-radius: 8px;
+    -webkit-transition: -webkit-transform 0.3s ease, -webkit-box-shadow 0.3s ease;
+    transition: -webkit-transform 0.3s ease, -webkit-box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, -webkit-transform 0.3s ease, -webkit-box-shadow 0.3s ease;
+}
+.card p::after {
+   content: "welcome to georgia";
+   color: var(--accent);
+   font-weight: bold;
+   font-style: italic;
+}
+.card :hover {
+    -webkit-transform: scale(1.03);
+        -ms-transform: scale(1.03);
+            transform: scale(1.03);
+    -webkit-box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .grid-container {
+        -ms-grid-columns: 1fr;
+        grid-template-columns: 1fr;
+    }
+}
+footer {
+    padding: 30px;
+    text-align: center;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+}
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--accent); }
+::-moz-selection { background: var(--accent); color: white; }
+::selection { background: var(--accent); color: white; }
+    
+   
